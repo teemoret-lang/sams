@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'kr.sams.mobile'; compileSdk 35
+ defaultConfig { applicationId 'kr.sams.mobile'; minSdk 23; targetSdk 34; versionCode 196; versionName '1.9.6' }
+}
